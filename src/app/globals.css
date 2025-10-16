@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  /* 2a. Define a custom theme variable for Poppins */
+  --font-poppins: "Poppins", sans-serif;
+  
+  /* 2b. Override the default sans-serif font variable to use Poppins */
+  --font-sans: var(--font-poppins);
+}
