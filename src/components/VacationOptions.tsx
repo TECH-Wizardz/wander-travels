@@ -1,8 +1,12 @@
 // VacationOptions.tsx
 import { Check, X } from "lucide-react";
 
-const Badge = ({ children }: { children: React.ReactNode }) => (
-  <span className="inline-flex items-center rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-slate-800 ring-1 ring-slate-200">
+const Badge = ({ children, isDiscount = false }: { children: React.ReactNode; isDiscount?: boolean }) => (
+  <span className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold ${
+    isDiscount 
+      ? 'bg-slate-800 text-white' 
+      : 'bg-slate-100 text-slate-800'
+  }`}>
     {children}
   </span>
 );
@@ -16,9 +20,9 @@ const FeatureRow = ({
 }) => (
   <div className="flex items-start gap-2 text-sm">
     {ok ? (
-      <Check className="mt-0.5 h-4 w-4 flex-none text-emerald-600" />
+      <Check className="mt-0.5 h-4 w-4 flex-none text-green-600" />
     ) : (
-      <X className="mt-0.5 h-4 w-4 flex-none text-rose-600" />
+      <X className="mt-0.5 h-4 w-4 flex-none text-red-600" />
     )}
     <span className="text-slate-700">{children}</span>
   </div>
@@ -26,7 +30,7 @@ const FeatureRow = ({
 
 export default function VacationOptions() {
   return (
-    <section className="mx-auto w-full">
+    <section className="mx-auto w-full my-8 md:my-12 lg:my-16 xl:my-20 px-4 md:px-8 lg:px-12 xl:px-16">
       <div className="mx-auto max-w-6xl px-6 py-10 md:px-12">
         {/* Heading */}
         <div className="mb-8 text-center">
@@ -41,7 +45,7 @@ export default function VacationOptions() {
         </div>
 
         {/* Cards container */}
-        <div className="overflow-hidden rounded-2xl bg-emerald-50 ring-1 ring-emerald-100">
+        <div className="overflow-hidden rounded-2xl ring-1 ring-green-100" style={{ backgroundColor: '#eff8f3' }}>
           <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x">
             
             {/* Card template */}
@@ -50,7 +54,7 @@ export default function VacationOptions() {
                 title: "Flexible Individual Travel",
                 badges: ["Best Selling"],
                 price: "USD $500",
-                desc: "Perfect for families who want privacy, flexibility, and full customization.",
+                desc: "Perfect for families who want to travel with privacy, need full flexibility, and have specific requirements.",
                 features: [
                   "Private Trip",
                   "Fully customised",
@@ -67,12 +71,12 @@ export default function VacationOptions() {
                 title: "Small Group Tours",
                 badges: ["Group Adventure", "20% Off"],
                 price: "USD $602",
-                desc: "Ideal for those who enjoy group travel with less flexibility.",
+                desc: "Ideal for those who love travelling in small groups, and have less flexibility during their travels and dates.",
                 features: [
-                  "Small groups up to 16 people",
-                  "Fixed plan and dates",
+                  "Travelling with small groups of up to 16 people",
+                  "A fixed tour plan and fixed dates",
                   "Shared transport",
-                  "Limited flexibility",
+                  "No flexibility during travelling",
                 ],
                 rows: [
                   { label: "Dedicated Destination Expert", ok: true },
@@ -84,7 +88,7 @@ export default function VacationOptions() {
                 title: "Holiday Getaways",
                 badges: ["Ultimate Relaxing", "30% Off"],
                 price: "USD $374",
-                desc: "Perfect for flexible travelers seeking discounts and short getaways.",
+                desc: "Ideal for those who have flexible travel schedules, seeking discounted getaways, offering reduced prices and shorter travel distances.",
                 features: [
                   "Private Trip",
                   "Fixed travel period",
@@ -94,7 +98,7 @@ export default function VacationOptions() {
                 ],
                 rows: [
                   { label: "Dedicated Destination Expert", ok: false },
-                  { label: "24/7 global care", ok: false },
+                  { label: "24/7 global care", ok: true },
                   { label: "Account Manager", ok: false },
                 ],
               },
@@ -107,7 +111,7 @@ export default function VacationOptions() {
                   {/* Badges */}
                   <div className="flex flex-wrap gap-2">
                     {card.badges.map((b) => (
-                      <Badge key={b}>{b}</Badge>
+                      <Badge key={b} isDiscount={b.includes('%')}>{b}</Badge>
                     ))}
                   </div>
 
@@ -145,7 +149,7 @@ export default function VacationOptions() {
 
                 {/* Button */}
                 <div className="mt-8 flex justify-center">
-                  <button className="inline-flex items-center justify-center rounded-full bg-emerald-600 px-6 py-3 text-sm font-semibold text-white shadow hover:bg-emerald-700 transition">
+                  <button className="inline-flex items-center justify-center rounded-full bg-green-500 px-6 py-3 text-sm font-semibold text-white shadow hover:bg-green-600 transition">
                     Get a Quote
                   </button>
                 </div>

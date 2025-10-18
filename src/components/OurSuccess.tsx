@@ -79,49 +79,44 @@ export default function OurSuccess() {
   }, []);
 
   return (
-    <section ref={ref} className="mx-auto w-full">
-      <div className="mx-auto max-w-6xl px-6 py-12 md:px-12">
+    <section ref={ref} className="w-full">
+      <div className="w-full px-6 py-16 md:px-12 lg:px-16 xl:px-20">
         {/* Heading & copy */}
-        <div className="grid grid-cols-1 items-start gap-6 md:grid-cols-2">
-          <div>
-            <h2 className="text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
-              <span className="text-black">Our</span> <span className="text-slate-900">Success</span>
-            </h2>
-            <p className="mt-3 max-w-xl text-sm leading-6 text-slate-700 md:text-base">
-              We are pleased to have helped over ten thousand clients since 2010, and our destination
-              experts love seeing happy travellers!
-            </p>
-            <button className="mt-6 inline-flex items-center rounded-full bg-black px-6 py-3 text-sm font-medium text-white transition hover:bg-slate-800">
-              Read More
-            </button>
-          </div>
+        <div className="mb-16 text-center">
+          <h2 className="text-xl font-semibold tracking-tight text-slate-900 md:text-2xl lg:text-3xl">
+            <span className="font-bold">Our</span> <span className="font-semibold text-slate-900">Success</span>
+          </h2>
+          <p className="mt-4 max-w-2xl mx-auto text-base leading-7 text-slate-700 md:text-lg">
+            We are pleased to have helped over ten thousand clients since 2010, and our destination
+            experts love seeing happy travellers!
+          </p>
+        </div>
 
-          {/* Stats */}
-          <div className="grid grid-cols-2 gap-x-10 gap-y-12 md:gap-x-16">
-            <Stat
-              icon={Plane}
-              target={100}
-              suffix="+"
-              label="Destination Experts"
-              inView={inView}
-            />
-            <Stat icon={Globe2} target={10} suffix="+" label="Destinations" inView={inView} />
-            <Stat
-              icon={Headphones}
-              target={200}
-              suffix="+"
-              label="Different tours"
-              inView={inView}
-            />
-            <Stat
-              icon={Users}
-              target={10}
-              suffix="+"
-              label="Trusted customers"
-              inView={inView}
-              bigK
-            />
-          </div>
+        {/* Stats */}
+        <div className="grid grid-cols-2 gap-x-8 gap-y-16 md:grid-cols-4 md:gap-x-12 lg:gap-x-16 xl:gap-x-20">
+          <Stat
+            icon={Plane}
+            target={100}
+            suffix="+"
+            label="Destination Experts"
+            inView={inView}
+          />
+          <Stat icon={Globe2} target={10} suffix="+" label="Destinations" inView={inView} />
+          <Stat
+            icon={Headphones}
+            target={200}
+            suffix="+"
+            label="Different tours"
+            inView={inView}
+          />
+          <Stat
+            icon={Users}
+            target={10}
+            suffix="+"
+            label="Trusted customers"
+            inView={inView}
+            bigK
+          />
         </div>
       </div>
     </section>

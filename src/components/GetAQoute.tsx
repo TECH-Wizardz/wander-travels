@@ -2,7 +2,7 @@ import { Mail, Phone, MapPin, User } from "lucide-react";
 
 export default function GetAQuote() {
   return (
-    <section className="w-full bg-blue-50 py-14">
+    <section className="w-full bg-blue-50 py-14 my-8 md:my-12 lg:my-16 xl:my-20">
       <div className="mx-auto max-w-6xl px-6 md:px-12">
         {/* Header */}
         <div className="mb-8 max-w-2xl">

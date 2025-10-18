@@ -2,7 +2,7 @@ import { Mail, MessageSquare, ClipboardCheck, Plane } from "lucide-react";
 
 const HowItWorks = () => {
   return (
-    <section className="px-50 my-15">
+    <section className="px-4 md:px-8 lg:px-12 xl:px-16 my-8 md:my-12 lg:my-16 xl:my-20">
     <div className="bg-green-50 py-12 rounded-2xl px-4 md:px-10">
       <h2 className="text-3xl font-bold text-center mb-10">
         How It Works

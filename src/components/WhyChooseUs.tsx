@@ -3,7 +3,7 @@ import { Plane, Headphones, BadgeDollarSign, CalendarDays } from "lucide-react";
 
 export default function WhyChooseUs() {
   return (
-    <section className="mx-auto w-full">
+    <section className="mx-auto w-full my-8 md:my-12 lg:my-16 xl:my-20 px-4 md:px-8 lg:px-12 xl:px-16">
       <div className="mx-auto max-w-6xl rounded-2xl bg-blue-50 px-6 py-12 shadow-sm md:px-12">
         {/* Heading + Subheading */}
         <div className="mx-auto max-w-3xl text-center">

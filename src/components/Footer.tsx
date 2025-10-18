@@ -2,7 +2,7 @@ import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from "lucide-react"
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-black text-gray-300">
+    <footer className="w-full mt-20 bg-black text-gray-300">
       <div className="mx-auto max-w-7xl px-6 py-14 md:px-12">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-4">
           {/* Column 1 */}

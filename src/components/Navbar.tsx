@@ -1,6 +1,12 @@
+'use client';
+
+import { useRouter } from 'next/navigation';
+
 const Navbar = () => {
+  
+  const router = useRouter()  
   return (
-    <div className="w-full py-2 bg-white border-b border-gray-200  flex  justify-between items-center px-50 fixed top-0 z-50">
+    <div className="w-full py-2 bg-white border-b border-gray-200  flex  justify-between items-center px-4 md:px-8 lg:px-12 xl:px-16 fixed top-0 z-50">
       <div className="container mx-auto flex gap-20 items-center">
         <h1 className="text-xl ">
           {" "}
@@ -8,14 +14,17 @@ const Navbar = () => {
         </h1>
 
         <ul className="flex space-x-10 items-center font-light text-sm">
-          <li className="hover:text-green-500 cursor-pointer">
+          <li className="hover:text-green-500 cursor-pointer" onClick={() => router.push('/')}>
+            Home
+          </li>
+          <li className="hover:text-green-500 cursor-pointer" onClick={() => router.push('/tour')}>
             Holidays & Tours
           </li>
           <li className="hover:text-green-500 cursor-pointer">
             Success Stories
           </li>
-          <li className="hover:text-green-500 cursor-pointer">About us</li>
-          <li className="hover:text-green-500 cursor-pointer">FAQ</li>
+          <li className="hover:text-green-500 cursor-pointer" onClick={() => router.push('/about-us')}>About us</li>
+          <li className="hover:text-green-500 cursor-pointer" onClick={() => router.push('/faq')}>FAQ</li>
         </ul>
       </div>
 

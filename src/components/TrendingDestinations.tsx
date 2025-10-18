@@ -2,13 +2,13 @@
 'use client';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation, Autoplay } from 'swiper/modules';
-import SrilankaImg from '../assets/images/country/srilanka.jpeg'
-import MaldivesImg from '../assets/images/country/maldives.jpeg'
-import VietnamImg from '../assets/images/country/vietnam.jpeg'
-import IndonesiaImg from '../assets/images/country/indonesia.jpeg'
-import DubaiImg from '../assets/images/country/dubai.jpeg'
-import CambodiaImg from '../assets/images/country/cambodia.jpeg'
-import SingapureImg from '../assets/images/country/singapore.jpeg'
+import SrilankaImg from '../assets/images/country/sriLanka/srilankaTrending.jpeg'
+import MaldivesImg from '../assets/images/country/maldives/maldivesTrending.jpeg'
+import VietnamImg from '../assets/images/country/vietnam/vietnamTrending.jpeg'
+import IndonesiaImg from '../assets/images/country/indonesia/indonesiaTrending.jpeg'
+import DubaiImg from '../assets/images/country/dubai/dubaiTrending.jpeg'
+import CambodiaImg from '../assets/images/country/cambodia/cambodiaTrending.jpeg'
+import SingapureImg from '../assets/images/country/singapore/singaporeTrending.jpeg'
 
 import 'swiper/css';
 import 'swiper/css/navigation';
@@ -29,7 +29,7 @@ import 'swiper/css/navigation';
 
 const TrendingDestinations = () => {
   return (
-    <section className="my-30 px-50">
+    <section className="my-8 md:my-12 lg:my-16 xl:my-20 px-4 md:px-8 lg:px-12 xl:px-16">
       <div className="flex justify-between items-center mb-10">
         <h1 className="text-3xl">
           <span className="font-bold">Trending</span> Destinations
@@ -63,7 +63,7 @@ const TrendingDestinations = () => {
           backgroundImage: `url(${d.img})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-          height: '400px',
+          height: '25rem',
         }}
       >
         <div className="absolute bottom-0 left-0 p-4 text-white bg-gradient-to-t from-black/60 w-full">
